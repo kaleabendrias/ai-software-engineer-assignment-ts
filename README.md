@@ -7,6 +7,20 @@ This assignment evaluates your ability to:
 - write focused tests to reproduce a bug,
 - implement a minimal, reviewable fix.
 
+## How to Run Tests Locally
+
+```bash
+npm install
+npm test
+```
+
+## How to Build and Run Tests with Docker
+
+```bash
+docker build -t assignment-ts .
+docker run --rm assignment-ts
+```
+
 ## What you will do
 
 ### 1) Dockerfile (required)
